@@ -1,0 +1,74 @@
+   *{
+        margin-top: 0px;
+        padding: 0;
+        box-sizing: border-box;
+        display: flex;
+        width: 100vw;
+       
+        
+    }
+    .container{
+       
+        justify-content: space-around;
+        padding: 20px;
+        background-color: whitesmoke;
+        width: 100vw;
+       
+    }
+
+    .bol{
+        margin-top: 0%;
+        font-size: 2rem;
+        
+        
+    }
+    .chalidbody{
+        text-align: center;
+        padding: 50px;
+        text-decoration: none;
+        background-color: whitesmoke;
+        margin-left: -3%;
+        width: 100vw;
+       
+    }
+   
+    .butchalid{
+        background-color: dodgerblue;
+        border-radius: 25%;
+        padding: 15px;
+        
+       
+    }
+    .butchalid:active{
+        background-color: green;
+    }
+    .chalid1{
+        text-align: center;
+        margin-top: -7%;
+        width: 100vw;
+     
+
+    }
+    .feature{
+        font-size: 2rem;
+        margin-left: -2%;
+        margin-top: -1%;
+       
+    }
+    .imgchalid{
+        margin-top: -14%;
+        margin-left: 64.5%;
+        text-align: center;
+    }
+    .p1{
+        color: blue;
+        margin-right: 2%;
+        margin-top: 10%;
+
+    }
+    .p2{
+          
+        margin-left: -2%;
+        margin-top: -2%;
+    }
+   
